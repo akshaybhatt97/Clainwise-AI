@@ -1,0 +1,13 @@
+{
+  "agent_name": "claimwise-ai-agent",
+  "entrypoint": "backend/agentcore_app.py",
+  "region": "ap-south-1",
+  "environment": {
+    "APP_ENV": "dev",
+    "AWS_REGION": "ap-south-1",
+    "ENABLE_BEDROCK_RETRIEVAL": "true",
+    "ENABLE_BEDROCK_EXPLANATIONS": "true",
+    "BEDROCK_KNOWLEDGE_BASE_ID": "<set-in-agentcore>",
+    "BEDROCK_GENERATION_MODEL_ID": "<set-in-agentcore>"
+  }
+}

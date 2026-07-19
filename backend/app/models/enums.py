@@ -1,0 +1,30 @@
+from enum import Enum
+
+
+class ClaimStatus(str, Enum):
+    PENDING = "PENDING"
+    AI_REVIEWED = "AI_REVIEWED"
+    HUMAN_REVIEW_REQUIRED = "HUMAN_REVIEW_REQUIRED"
+    APPROVED = "APPROVED"
+    DENIED = "DENIED"
+    ADJUSTED = "ADJUSTED"
+
+
+class NetworkStatus(str, Enum):
+    IN_NETWORK = "IN_NETWORK"
+    OUT_OF_NETWORK = "OUT_OF_NETWORK"
+
+
+class RecommendationType(str, Enum):
+    APPROVE = "APPROVE"
+    DENY = "DENY"
+    APPROVE_PARTIAL = "APPROVE_PARTIAL"
+    REQUEST_INFO = "REQUEST_INFO"
+    MANUAL_REVIEW = "MANUAL_REVIEW"
+
+
+class JudgeVerdict(str, Enum):
+    PASS = "PASS"
+    PASS_WITH_WARNING = "PASS_WITH_WARNING"
+    FAIL = "FAIL"
+    NEEDS_HUMAN_REVIEW = "NEEDS_HUMAN_REVIEW"
